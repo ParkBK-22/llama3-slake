@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+
+# Outputs / caches
+outputs/raw/*.jsonl
+outputs/tables/*.csv
+outputs/tables/*.xlsx
+outputs/images/
+*.log
+*.tar.gz
+*.zip
+
+# HF / system caches
+.cache/
+.hf_home/

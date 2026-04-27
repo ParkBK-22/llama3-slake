@@ -1,0 +1,16 @@
+model_name: llava-hf/llama3-llava-next-8b-hf
+dataset_repo: mdwiratathya/SLAKE-vqa-english
+split: test
+conditions:
+  - original
+  - black
+  - patchshuffle_16
+  - no_image
+prompt_styles:
+  - no_prompt
+  - short_phrase
+max_new_tokens: 128
+image_size: 512
+patch_size: 16
+random_seed: 42
+output_dir: outputs/raw
